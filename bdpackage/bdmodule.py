@@ -1,5 +1,5 @@
 '''
-This This contains a dictionary of famous people's birthdays
+This contains a dictionary of famous people's birthdays
 and functions to access and display that information.
 '''
 
@@ -10,16 +10,17 @@ birthdays = {
     'Donald Trump': '06/14/1946',
     'Rowan Atkinson': '01/6/1955'}
 
+
 def print_birthdays():
-    '''Print all names available in the birthday dictionary.'''
-    print('Welcome to the birthday dictionary. We know the birthdays of these people:')
+    '''Print all names available in the birthday dict.'''
+    print('Welcome to the birthday dict. We know the birthdays of:')
     for name in birthdays:
         print(name)
 
+
 def return_birthday(name):
-    '''Print the birthday of the given person if it exists in the dictionary.'''
+    '''Print the birthday of the given person if it exists in the dict.'''
     if name in birthdays:
         print('{}\'s birthday is {}.'.format(name, birthdays[name]))
     else:
         print('Sadly, we don\'t have {}\'s birthday.'.format(name))
-
